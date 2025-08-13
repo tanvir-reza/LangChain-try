@@ -1,0 +1,6 @@
+.idea/
+.venv/
+.chainlit/
+.files/
+.vscode/
+.env
